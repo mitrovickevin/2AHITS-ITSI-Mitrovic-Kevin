@@ -4,8 +4,10 @@
 {
     int meinArray[5];
 
-    for (int i = 1; i < 5; i++)
+    for (int i = 0; i < 6; i++)
     {
+        meinArray[i] = i + 1;
+        
         printf("%d, ", meinArray[i]);
     }
 }

@@ -1,12 +1,12 @@
 #include <stdio.h>
 
-void ausgeben(int arr[], int size);
+void ausgeben(int arr[]);
 
 int main()
 { 
     int a[17]; 
 
-    ausgeben(a, 17);
+    ausgeben(a);
     
     return 0;
 }

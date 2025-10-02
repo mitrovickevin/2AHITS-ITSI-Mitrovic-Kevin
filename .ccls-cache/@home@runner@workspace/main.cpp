@@ -6,11 +6,11 @@ void output(int arr[], int size);
 int main()
 {
     int n = 0;
-    
-    int a[n];
 
     printf("Wie lang: ");
      scanf("%d", &n);
+
+    int a[n];
 
     fillArray(a, n);
     output(a, n);

@@ -8,8 +8,8 @@ int main()
     int n = 0;
 
     printf("Wie lang: ");
-    scanf("%d", &n);
-    
+     scanf("%d", &n);
+
     int a[n];
 
     fillArray(a, n);

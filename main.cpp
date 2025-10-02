@@ -13,7 +13,10 @@ int main()
     return 0;
 }
 
-void begruessung() { printf("Hallo. willkommen im Programm!"); }
+void begruessung() 
+{ 
+    printf("Hallo. willkommen im Programm!\n"); 
+}
 
 int verdopple(int x)
 {
@@ -21,4 +24,7 @@ int verdopple(int x)
     return x * 2;
 }
 
-void ergebnisAusgeben(int zahl) { printf("Das Ergebnis ist: %d\n", zahl); }
+void ergebnisAusgeben(int zahl) 
+{ 
+    printf("Das Ergebnis ist: %d\n", zahl); 
+}

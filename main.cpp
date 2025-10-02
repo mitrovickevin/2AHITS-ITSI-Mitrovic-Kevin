@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 void ausgeben(int arr[], int size);
+int verdoppeln_gerade_i(int arr[], int size);
 
 int main()
 {
@@ -27,3 +28,5 @@ void ausgeben(int arr[], int size)
         }
     }
 }
+
+int verdoppeln_gerade_i(int arr[], int size)

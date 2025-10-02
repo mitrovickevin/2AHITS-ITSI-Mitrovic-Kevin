@@ -3,6 +3,7 @@
 void begruessung();
 int addiere(int a, int b);
 int verdopple(int x);
+void verabschiedung();
 
 int main()
 {
@@ -16,6 +17,8 @@ int main()
     erg = addiere(z1, z2);
 
     enderg = verdopple(erg);
+
+    printf("")
 
     
 

@@ -26,5 +26,7 @@ int verdopple(int x)
 
 void ergebnisAusgeben(int zahl) 
 { 
+    verdopple(5) = zahl;
+    
     printf("Das Ergebnis ist: %d\n", zahl); 
 }

@@ -22,7 +22,7 @@ int main()
 
 void begruessung()
 {
-    printf("Hallo, willkomen im Programm!");
+    printf("Hallo, willkomen im Programm!\n");
 }
 
 int addiere(int a, int b)

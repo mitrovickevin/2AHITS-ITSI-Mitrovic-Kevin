@@ -2,18 +2,20 @@
 
 void begruessung();
 int addiere(int a, int b);
+int verdopple(int x);
 
 int main()
 {
     int z1 = 4;
     int z2 = 3;
     int erg = 0;
+    int enderg = 0;
     
     begruessung();
 
     erg = addiere(z1, z2);
 
-    printf("%d", erg);
+    enderg = verdopple(erg);
 
     
 
@@ -29,4 +31,9 @@ int addiere(int a, int b)
 {
 
     return a + b;
+}
+
+int verdopple(int x)
+{
+    return x * 2;
 }

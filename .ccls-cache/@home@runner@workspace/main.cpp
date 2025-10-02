@@ -1,32 +1,32 @@
 #include <stdio.h>
 
 void begruessung();
-int verdopple(int x);
-void ergebnisAusgeben(int zahl);
+int addiere(int a, int b);
 
 int main()
 {
+    int z1 = 4;
+    int z2 = 3;
+    int erg = 0;
+    
     begruessung();
 
-    ergebnisAusgeben(5);
+    erg = addiere(z1, z2);
+
+    printf("%d", erg);
+
+    
 
     return 0;
 }
 
-void begruessung() 
-{ 
-    printf("Hallo. willkommen im Programm!\n"); 
+void begruessung()
+{
+    printf("Hallo, willkomen im Programm!");
 }
 
-int verdopple(int x)
+int addiere(int a, int b)
 {
 
-    return x * 2;
-}
-
-void ergebnisAusgeben(int zahl) 
-{ 
-    verdopple(5) = zahl;
-    
-    printf("Das Ergebnis ist: %d\n", zahl); 
+    return a + b;
 }

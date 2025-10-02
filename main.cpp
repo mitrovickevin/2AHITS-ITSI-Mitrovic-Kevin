@@ -1,42 +1,29 @@
 #include <stdio.h>
 
-void begruessung();
-int addiere(int a, int b);
-int verdopple(int x);
-void verabschiedung();
+void ausgeben(int arr[], int size);
 
 int main()
 {
-    int z1 = 4;
-    int z2 = 3;
-    int erg = 0;
-    int enderg = 0;
-    
-    begruessung();
+    int a[10];
 
-    erg = addiere(z1, z2);
+    ausgeben(a, 10);
 
-    enderg = verdopple(erg);
-
-    printf("")
-
-    
-
-    return 0;
+        return 0;
 }
 
-void begruessung()
+void ausgeben(int arr[], int size)
 {
-    printf("Hallo, willkomen im Programm!\n");
-}
+    for (int i = 0; i < size; i++)
+    {
+        arr[i] = i + 1;
 
-int addiere(int a, int b)
-{
-
-    return a + b;
-}
-
-int verdopple(int x)
-{
-    return x * 2;
+        if (i < size - 1)
+        {
+            printf("%d, ", arr[i]);
+        }
+        else
+        {
+            printf("%d", arr[i]);
+        }
+    }
 }

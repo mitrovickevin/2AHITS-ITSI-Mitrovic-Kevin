@@ -1,13 +1,24 @@
 #include <stdio.h>
 
-    int main()
-{
-    int meinArray[5];
+void begruessung();
+int verdopple(int x);
+void ergebnisAusgeben(int zahl);
 
-    for (int i = 0; i < 6; i++)
-    {
-        meinArray[i] = i + 1;
-        
-        printf("%d, ", meinArray[i]);
-    }
+int main()
+{
+    begruessung();
+
+    ergebnisAusgeben(5);
+
+    return 0;
 }
+
+void begruessung() { printf("Hallo. willkommen im Programm!"); }
+
+int verdopple(int x)
+{
+
+    return x * 2;
+}
+
+void ergebnisAusgeben(int zahl) { printf("Das Ergebnis ist: %d\n", zahl); }

@@ -1,46 +1,30 @@
 #include <stdio.h>
 
-void fillArray(int arr[], int size);
-void output(int arr[], int size);
 
-int main()
+
+int main() 
 {
-    int n = 0;
+    int endErgebnis = 0;
+    int a[100];
+    int x;
 
-    printf("Wie lang: ");
-     scanf("%d", &n);
+    for(int i = 0; i < 100; i++)
+    {
+        a[i] = i;
+        printf(" %d ", a[i]);
+    }
+    
+    printf("\n");
+    
+    printf("Eingabe: ");
+     scanf(" %d", &x);
 
-    int a[n];
+    a[99] = a[99] + x;
 
-    fillArray(a, n);
-    output(a, n);
+    printf("Ergebnis: %d", a[99]);
+
+    
 
     return 0;
 }
 
-void fillArray(int arr[], int size)
-{
-    for (int i = 0; i < size; i++)
-    {
-        arr[i] = i + 1;
-    }
-
-    printf("\n");
-}
-
-void output(int arr[], int size)
-{
-    for (int i = 0; i < size; i++)
-    {
-        if (i < size - 1)
-        {
-            printf("%d, ", arr[i]);
-        }
-        else
-        {
-            printf("%d", arr[i]);
-        }
-    }
-
-    printf("\n");
-}

@@ -1,68 +1,90 @@
 #include <stdio.h>
 
+void Headline();
+int whichchartype(char c);
+char changecase(char c);
+
 int main()
 {
-    char zeichen;
-    zeichen = 'z';
-    char a = 'a';
-    char b = 'b';
-    char eingabe;
-    int anzahl;
-    printf(" das Zeichen ist: <%c>%c%c\n", zeichen, a, b);
-    printf("ASCII Code Zeichen-Nummer\n");
-    printf("Der Code für das Zeichen \"%c\" ist %d oder 0x%x\n", a, a, a);
-    // erste Eingabe
-    printf("erste Eingabe: ");
-    scanf("%c", &eingabe);
-    printf("Die Eingabe war '%c'\n", eingabe);
-    // zweite Eingabe Falsch --> es wird die Enter/Return Taste der Ersten
-    // Eingabeübernommen
+    char input;
+    char all;
+    
+    Headline();
+    
+    printf("Eingabe: ");
+     scanf("%c%*c", &input);
 
-    printf("zweite Eingabe: ");
-    scanf("%c", &eingabe);
+    if (input == '1')
+    {
+        printf("Sie haben den Operator "whichchartype" ausgewaehlt !\n");
+        
+        whichchartype(all);
+    }    
+        
 
-    printf("Die Eingabe war '%c'\n", eingabe);
 
-    printf("-------- richtig mit %%c%%*c-----------\n");
-
-    printf("dritte Eingabe: ");
-    scanf("%c%*c", &eingabe);
-    printf("Eingabe war: '%c'\n", eingabe);
-
-    // weitere eingabe, welche das eingegebene Zeichen richtig übernimmt.
-
-    printf("vierte Eingabe: ");
-    scanf("%c%*c", &eingabe);
-    printf("Eingabe war: '%c'\n", eingabe);
-     printf("\n-------- Character Eingabe mit vorangehenden Integer Eingaben -----------\n");
-     printf("-------- falsch - Return Taste von erster Eingabe übernommen -----------\n");
-     printf("erste Eingabe (Zahl): ");
-     scanf("%d", &anzahl);
-     printf("Eingabe war: '%d'\n", anzahl);
-
-    // zweite Eingabe -- Character \n von voriger Zahleneingabe wird übernommen
-     printf("zweite Eingabe (Zeichen): ");
-     scanf("%c%*c", &eingabe);
-     printf("Eingabe war: '%c'\n", eingabe);
-     printf("-------- richtig -----------\n");
-     printf("erste Eingabe (Zahl): ");
-     scanf("%d%*c", &anzahl);
-     printf("Eingabe war: '%d'\n", anzahl);
-     // zweite Eingabe -- Character
-     printf("zweite Eingabe (Zeichen)[j|n]: ");
-     scanf("%c%*c", &eingabe);
-     printf("Eingabe war: '%c'\n", eingabe);
-     if (eingabe == 'j')
-     {
-        printf("Eingabe war: ja");
-     }
-     else if (eingabe == 'n')
-     {
-        printf("Eingabe war: nein ");
-     }
-     else
-     {
-        printf("Eingabe war: '%c'\n", eingabe);
-     }
     return 0;
+}
+
+void Headline()
+{
+    printf("Welchen Operator moechte Sie auswaehlen ?\n");
+    printf("1 . . . . . which char type\n");
+    printf("2 . . . . . change case\n");
+    printf("3 . . . . . caeser erc\n\n");
+}
+
+int whichchartype(char c)
+{
+    char zeichen;
+    int ascii_wert;
+
+    printf("Bitte ein Zeichen eingeben: ");
+    scanf("%c%*c", &zeichen);
+
+    ascii_wert = (int)zeichen;
+
+    if (ascii_wert >= 65 && ascii_wert <= 90)
+    {
+        printf("'%c' ist ein Großbuchstabe (ASCII: %d).\n", zeichen,
+               ascii_wert);
+    }
+    else if (ascii_wert >= 97 && ascii_wert <= 122)
+    {
+        printf("'%c' ist ein Kleinbuchstabe (ASCII: %d).\n", zeichen,
+               ascii_wert);
+    }
+    else
+    {
+        printf("'%c' ist kein Buchstabe, sondern ein anderes Zeichen "
+               "(ASCII: %d).\n",
+               zeichen, ascii_wert);
+    }
+
+    return zeichen;
+}
+
+char changecase(char c)
+{
+    char zeichen;
+
+    printf("Bitte ein Zeichen eingeben: ");
+    scanf("%c%*c", &zeichen);
+
+    if (zeichen >= 'a' || zeichen <= 'z')
+    {
+        char gross = zeichen - 32;
+        printf("Umwandlung: %c\n", gross);
+    }
+    else if (zeichen >= 'A' || zeichen <= 'Z')
+    {
+        char klein = zeichen + 32;
+        printf("Umwandlung: %c\n", klein);
+    }
+    else
+    {
+        printf("'%c' ist kein Buchstabe.\n", zeichen);
+    }
+
+    return zeichen;
 }

@@ -16,7 +16,7 @@ int main()
 
     if (input == '1')
     {
-        printf("Sie haben den Operator "whichchartype" ausgewaehlt !\n");
+        printf("Sie haben den Operator \"whichchartype"\ ausgewaehlt !\n");
         
         whichchartype(all);
     }    

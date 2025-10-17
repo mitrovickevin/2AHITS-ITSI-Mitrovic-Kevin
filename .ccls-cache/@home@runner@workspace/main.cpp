@@ -9,7 +9,7 @@ int main()
     char wor[] = "AHITS";
 
     len(wor);
-    search(wor, A);
+    search(wor, 'A');
 }
 
 int len(char t[])

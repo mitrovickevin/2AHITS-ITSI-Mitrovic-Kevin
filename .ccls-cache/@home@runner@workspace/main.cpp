@@ -1,48 +1,29 @@
 #include <stdio.h>
 
-int len(char t[]);
+void reverse_inplace(char s[]);
 
-int search(char s[], char c);
-
-int main()
+int main() 
 {
-    char wor[] = "AHITS";
+    char r[] = "HalloWelt";
 
-    len(wor);
-    search(wor, 'A');
+    printf("Original: %s\n", r);
+
+    reverse_inplace(r);
+
+    printf("Umgekehrt: %s", reverse_inplace(r));
+
+    
 }
 
-int len(char t[])
+void reverse_inplace(char s[])
 {
-    int sum = 0;
-
-    int i = 0;
-    while (t[i] != '\0')
-    {
-        printf("%c", t[i]);
-
-        sum++;
-        i++;
+    int i = 4;
+    
+    while(s[i] != '\0')
+    {   
+         printf("%c", s[i]);
+        
+        i--;
     }
-
-    printf("\n%d", sum);
-
-    return 0;
-}
-
-int search(char s[], char c)
-{
-    int i = 0;
-
-    while (s[i] != '\0')
-    {
-        if (c == s[i])
-        {
-            return i;
-        }
-        else
-        {
-        return -1;
-        }
-    }
+    
 }

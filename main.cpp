@@ -8,9 +8,7 @@ int main()
 
     printf("Original: %s\n", r);
 
-    reverse_inplace(r);
-
-    printf("Umgekehrt: %s", r);
+    printf("Umgekehrt: %s", reverse_inplace(r));
 
     
 }

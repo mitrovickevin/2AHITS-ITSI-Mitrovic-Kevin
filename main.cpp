@@ -1,27 +1,47 @@
 #include <stdio.h>
 
-void reverse_inplace(char s[]);
+void bubble_sort(int a[], int n);
+
 
 int main() 
 {
-    char r[] = "HalloWelt";
+    int arr[] = {2, 1, 5, 3, 4};
 
-    printf("Original: %s\n", r);
+    bubble_sort(arr, 5);
 
-    printf("Umgekehrt: %s", reverse_inplace(r));
+    for (int i = 0; i < 5; i++)
+    {
+        printf("%d ", arr[i]);
+    }
 
-    
+        
+    return 0;
 }
 
-void reverse_inplace(char s[])
+
+void bubble_sort(int a[], int n)
 {
-    int i = 4;
-    
-    while(s[i] != '\0')
-    {   
-         printf("%c", s[i]);
+    int sortiert = 0;
+
+    while (sortiert == 0)
+    {
+        sortiert = 1;
+
         
-        i--;
+        for(int i = 0; i < n; i++)
+            {
+
+                if(a[i] > a[i + 1])
+                {   
+                    a[i] = a[i + 1];   
+                    a[i + 1] = a[i];  
+
+                    sortiert = 0;
+                }
+
+            }
+
+        n--;
     }
     
 }

@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void bubble_sort(int a[], int n);
+int bubble_sort(int a[], int n);
 
 
 int main() 
@@ -17,7 +17,7 @@ int main()
 }
 
 
-void bubble_sort(int a[], int n)
+int bubble_sort(int a[], int n)
 {
     int sortiert = 0;
 
@@ -41,5 +41,6 @@ void bubble_sort(int a[], int n)
 
         n--;
     }
-    
+
+    return 0;
 }

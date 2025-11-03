@@ -1,25 +1,23 @@
 #include <stdio.h>
 
-void bubble_sort(int a[], int n);
+int bubble_sort(int a[], int n);
 
 
 int main() 
 {
     int arr[] = {2, 1, 5, 3, 4};
+    int bubble_s = 0;
 
-    bubble_sort(arr, 5);
+    bubble_s = bubble_sort(arr, 5);
 
-    for (int i = 0; i < 5; i++)
-    {
-        printf("%d ", arr[i]);
-    }
+    printf("%d", bubble_s);
 
         
     return 0;
 }
 
 
-void bubble_sort(int a[], int n)
+int bubble_sort(int a[], int n)
 {
     int sortiert = 0;
 
@@ -43,5 +41,6 @@ void bubble_sort(int a[], int n)
 
         n--;
     }
-    
+
+    return 0;
 }

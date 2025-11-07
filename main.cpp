@@ -2,7 +2,6 @@
 
 void copy(char dest[], char src[]);
 void cat(char dest[], char src[]);
-int searchLast(char s[], char c);
 
 
 int main() 
@@ -18,7 +17,7 @@ int main()
     cat(wor, ad);
     printf("%s\n", wor);
 
-    searchLast(wor, 'a');
+    searchLast(wor, 'y');
     printf("%s\n", wor);
 
 }

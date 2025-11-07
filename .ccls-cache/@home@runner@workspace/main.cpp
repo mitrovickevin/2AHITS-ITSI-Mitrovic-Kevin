@@ -17,7 +17,7 @@ int main()
     cat(wor, ad);
     printf("%s\n", wor);
 
-    searchLast(wor, 'a');
+    searchLast(wor, 'y');
     printf("%s\n", wor);
 
 }

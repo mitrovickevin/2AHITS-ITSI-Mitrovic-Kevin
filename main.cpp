@@ -1,46 +1,74 @@
 #include <stdio.h>
 
-int bubble_sort(int a[], int n);
+void copy(char dest[], char src[]);
+void cat(char dest[], char src[]);
+int searchLast(char s[], char c);
 
 
 int main() 
 {
-    int arr[] = {2, 1, 5, 3, 4};
-    int bubble_s = 0;
+    char wor[] = "Kevin";
+    char ad[] = "Okay";
+    
+    char an[20];
 
-    bubble_s = bubble_sort(arr, 5);
+    copy(wor, an);
+    printf("%s\n", wor);
 
-    printf("%d", bubble_s);
+    cat(wor, ad);
+    printf("%s\n", wor);
 
-        
-    return 0;
+    searchLast(wor, 'a');
+    printf("%s\n", wor);
+
 }
 
-
-int bubble_sort(int a[], int n)
+void copy(char dest[], char src[])
 {
-    int sortiert = 0;
+    int i = 0;
 
-    while (sortiert == 0)
+    while(i < 10 && src[i] != '\0')
     {
-        sortiert = 1;
+          src[i] = dest[i];      
 
-        
-        for(int i = 0; i < n; i++)
-            {
-
-                if(a[i] > a[i + 1])
-                {   
-                    a[i] = a[i + 1];   
-                    a[i + 1] = a[i];  
-
-                    sortiert = 0;
-                }
-
-            }
-
-        n--;
+          i++;  
     }
 
-    return 0;
+       
 }
+
+void cat(char dest[], char src[])
+{
+    int i = 0; 
+    int j = 0; 
+
+   
+    while (dest[i] != '\0') {
+        i++;
+    }
+
+
+    while (src[j] != '\0') {
+        dest[i] = src[j];
+        i++;
+        j++;
+    }
+
+    dest[i] = '\0';
+}
+
+int searchLast(char s[], char c)
+    {
+        int i = 0;
+        int last = -1; 
+
+        while (s[i] != '\0') {
+            if (s[i] == c) {
+                last = i;   
+            }
+            i++;
+        }
+
+        return last;  
+    }
+

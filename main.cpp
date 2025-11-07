@@ -2,7 +2,7 @@
 
 void copy(char dest[], char src[]);
 void cat(char dest[], char src[]);
-
+int searchLast(char s[], char c);
 
 int main() 
 {

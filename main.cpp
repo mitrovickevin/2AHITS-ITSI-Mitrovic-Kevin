@@ -55,14 +55,18 @@ char getat(char* p, int n)
 #include <stdio.h>
 
 int strlenp(char* p);
+char strlastcharp(char* p);
+char xifyp(char* p);
 
 int main() 
 {
     char wor[] = "Kevin";
 
     int laenge = strlenp(wor);
-
-    printf("Die laenge beträgt: %d\n", laenge);
+    char lastLetter = strlastcharp(wor);
+    
+    printf("Die laenge betraegt: %d\n", laenge);
+    printf("Der letzte Buchstabe ist: %c", lastLetter);
 
 }
 
@@ -71,10 +75,35 @@ int strlenp(char* p)
     int len = 0;
     
     while(*p != '\0')
-    {
-        len++;
-        p++;
-    }
+        {
+            len++;
+            p++;
+        }
 
     return len;
+}
+
+char strlastcharp(char* p)
+{
+    while(*p != '\0')
+    {
+      p++;  
+    }
+
+    p--;
+    
+    return *p;
+}
+
+char xifyp(char* p, int n)
+{
+    p = p + n; 
+    
+    while(*p != '\0')
+    {
+        *p = 'x';
+        p++;
+    }
+    
+    return *p;
 }
